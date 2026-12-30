@@ -1,0 +1,10 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="01_BuildAndLink/01_BuildAndLink.vcxproj" Id="4f3ff4ee-ea8a-4121-b061-5cf85a87988c" />
+  <Project Path="02_PointerAndReference/02_PointerAndReference.vcxproj" Id="9b0e3455-8334-4b0f-a4a9-775c7d3f77ed" />
+  <Project Path="03_StackAndHeap/03_StackAndHeap.vcxproj" Id="581b0135-4f3c-45cc-883e-dd9a84ff7943" />
+  <Project Path="04_String/04_String.vcxproj" Id="ba8bab70-4214-40e1-97f8-f61957870ab2" />
+  <Project Path="KVector/KVector.vcxproj" Id="830ede25-e748-4067-b499-256a0da788d7" />
+</Solution>
